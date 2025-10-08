@@ -10,7 +10,7 @@ type RandHandler struct{}
 
 func (handler *RandHandler) Rand() http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
-		num := rand.Intn(7)
+		num := rand.Intn(6) + 1
 		w.Write([]byte(strconv.Itoa(num)))
 	}
 }
