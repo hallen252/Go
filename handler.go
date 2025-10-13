@@ -15,7 +15,7 @@ func (handler *RandHandler) Rand() http.HandlerFunc {
 	}
 }
 
-func NewRandHandler(router *http.ServeMux) *RandHandler {
+func NewRandHandler(router *http.ServeMux) {
 	handler := &RandHandler{}
 	router.HandleFunc("/rand", handler.Rand())
 }
